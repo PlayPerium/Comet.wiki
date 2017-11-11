@@ -22,4 +22,4 @@ npm run cbuild
 
 ***
 
-**_Tip:_** Tip: Too easily open a command prompt, hold down the shift key and right-click in your main folder, and then click on "Open Command window here" or "Open PowerShell here".
+**_Tip:_** Too easily open a command prompt on windows, hold down the shift key and right-click in your main folder, and then click on "Open Command window here" or "Open PowerShell here".
