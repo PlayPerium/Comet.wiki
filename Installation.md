@@ -7,3 +7,7 @@
 npm install
 ```
 That's it! You have a full running Comet repository and can begin to work on your app.
+
+***
+
+**_Tip:_** Too easily open a command prompt on windows, hold down the shift key and right-click in your main folder, and then click on "Open Command window here" or "Open PowerShell here".
