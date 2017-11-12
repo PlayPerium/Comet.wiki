@@ -13,5 +13,5 @@ For a Debug Build click on "Debug" > "Start Debugging" after that your App windo
 
 ## Build and Clean Build
 
-For a Release Build you must hold down the `Strg`, `Shift` and `B` key then you must choose the task and hit twice on `Enter`. Now the Build should run.
+For a Release Build you must hold down the `Strg`, `Shift` and `B` key then you must choose the task and hit on `Enter`. Now the Build should run.
 
