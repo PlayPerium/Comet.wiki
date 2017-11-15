@@ -1,6 +1,6 @@
 ## Installation
 
-1. Download and Install [NodeJS](https://nodejs.org).
+1. Download and Install [NodeJS](https://nodejs.org) (LTS version recommended).
 2. Download the latest stable [Comet release](https://github.com/PlayPerium/Comet/releases) and unzip it.
 3. Go into the unzipped folder and open a Command prompt then run:
 ```
